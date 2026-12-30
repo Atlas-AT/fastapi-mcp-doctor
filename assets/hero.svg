@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400">
+<rect width="1280" height="400" fill="#171512"/>
+
+<circle cx="180" cy="200" r="110" fill="none" stroke="#D97757" stroke-width="3"/>
+<path d="M180 120 v55" stroke="#D97757" stroke-width="10" stroke-linecap="round"/>
+<circle cx="180" cy="225" r="10" fill="#D97757"/>
+<text x="340" y="165" font-family="monospace" font-size="64" fill="#F5EFE6">fastapi-mcp-doctor</text>
+<text x="344" y="225" font-family="monospace" font-size="29" fill="#C9BBA6">Your Depends() auth does not protect your MCP tools.</text>
+<text x="344" y="275" font-family="monospace" font-size="24" fill="#D97757">Scan the code. Probe the server. RED or GREEN, with proof.</text>
+</svg>

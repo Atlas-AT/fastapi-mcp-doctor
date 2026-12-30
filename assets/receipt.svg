@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="460" viewBox="0 0 1280 460">
+<rect width="1280" height="460" fill="#171512"/>
+
+<text x="60" y="70" font-family="monospace" font-size="34" fill="#F5EFE6">Sample verdict (real captured run)</text>
+<g font-family="monospace" font-size="25">
+<text x="60" y="140" fill="#E5484D">Verdict: RED  http://127.0.0.1:8791/mcp</text>
+<text x="60" y="195" fill="#C9BBA6">  initialize (no credentials): HTTP 200</text>
+<text x="60" y="245" fill="#C9BBA6">  tools/list (no credentials): HTTP 200  tools: get_stock</text>
+<text x="60" y="295" fill="#C9BBA6">  tools/call get_stock (no credentials): HTTP 200</text>
+<text x="60" y="360" fill="#F5EFE6">REST /stock without key: 401. Tool call without key: 200.</text>
+<text x="60" y="410" fill="#D97757">Depends() guarded the route. Nothing guarded the tool.</text>
+</g>
+</svg>

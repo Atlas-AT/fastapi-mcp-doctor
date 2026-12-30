@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360">
+<rect width="1280" height="360" fill="#171512"/>
+
+<text x="60" y="70" font-family="monospace" font-size="34" fill="#F5EFE6">How it works</text>
+<g font-family="monospace" font-size="23">
+<rect x="60" y="110" width="340" height="170" rx="14" fill="none" stroke="#D97757" stroke-width="2"/>
+<text x="90" y="165" fill="#D97757">1. scan</text>
+<text x="90" y="210" fill="#C9BBA6">AST scan: app.mcp(),</text>
+<text x="90" y="245" fill="#C9BBA6">Depends, Header params,</text>
+<text x="90" y="280" fill="#C9BBA6">legacy fastapi_mcp</text>
+<text x="420" y="205" fill="#F5EFE6" font-size="36">-&gt;</text>
+<rect x="480" y="110" width="340" height="170" rx="14" fill="none" stroke="#D97757" stroke-width="2"/>
+<text x="510" y="165" fill="#D97757">2. probe</text>
+<text x="510" y="210" fill="#C9BBA6">Unauthenticated MCP</text>
+<text x="510" y="245" fill="#C9BBA6">initialize, tools/list,</text>
+<text x="510" y="280" fill="#C9BBA6">tools/call. No credentials.</text>
+<text x="840" y="205" fill="#F5EFE6" font-size="36">-&gt;</text>
+<rect x="900" y="110" width="320" height="170" rx="14" fill="none" stroke="#D97757" stroke-width="2"/>
+<text x="930" y="165" fill="#D97757">3. verdict</text>
+<text x="930" y="210" fill="#E5484D">RED: proven open</text>
+<text x="930" y="245" fill="#46A758">GREEN: 401 enforced</text>
+<text x="930" y="280" fill="#C9BBA6">Exit 2 / 1 / 0 for CI</text>
+</g>
+</svg>
